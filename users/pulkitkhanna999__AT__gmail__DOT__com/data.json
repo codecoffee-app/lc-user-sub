@@ -1,0 +1,13 @@
+{
+  "submissions": {
+    "employee-earliest-hire-date": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1796234506689,
+        "index": 1,
+        "language": "mysql"
+      }
+    ]
+  }
+}
