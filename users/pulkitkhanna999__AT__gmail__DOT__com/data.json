@@ -8,6 +8,15 @@
         "index": 1,
         "language": "mysql"
       }
+    ],
+    "multiply-two-promises": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1796321559480,
+        "index": 2,
+        "language": "javascript"
+      }
     ]
   }
 }
