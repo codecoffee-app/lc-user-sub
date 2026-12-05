@@ -1,0 +1,13 @@
+{
+  "submissions": {
+    "resolve-first-promise": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1796426215030,
+        "index": 0,
+        "language": "javascript"
+      }
+    ]
+  }
+}
