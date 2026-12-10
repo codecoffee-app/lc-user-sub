@@ -1,0 +1,20 @@
+{
+  "submissions": {
+    "cpp-power-of-number": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1796843592245,
+        "index": 0,
+        "language": "cpp"
+      },
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1796843800106,
+        "index": 0,
+        "language": "cpp"
+      }
+    ]
+  }
+}
