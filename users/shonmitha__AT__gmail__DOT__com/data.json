@@ -1,0 +1,13 @@
+{
+  "submissions": {
+    "employees-in-hr-department": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1797051623144,
+        "index": 0,
+        "language": "mysql"
+      }
+    ]
+  }
+}
