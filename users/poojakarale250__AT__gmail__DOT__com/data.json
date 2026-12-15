@@ -8,6 +8,24 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-even-odd": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797262443435,
+        "index": 1,
+        "language": "cpp"
+      }
+    ],
+    "cpp-hours-to-minutes": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797326191735,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
