@@ -26,6 +26,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-positive-negative-zero": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797398037091,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
