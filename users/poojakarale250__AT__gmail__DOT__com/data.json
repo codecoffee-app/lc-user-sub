@@ -35,6 +35,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-max-of-two-numbers": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797485104831,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }

@@ -1,0 +1,34 @@
+{
+  "submissions": {
+    "total-order-amount-per-employee": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1797548431713,
+        "index": 0,
+        "language": "mysql"
+      },
+      {
+        "url": "1.json",
+        "status": "System Error",
+        "timestamp": 1797548469434,
+        "index": 1,
+        "language": "mysql"
+      },
+      {
+        "url": "1.json",
+        "status": "System Error",
+        "timestamp": 1797548492014,
+        "index": 2,
+        "language": "mysql"
+      },
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1797548549072,
+        "index": 3,
+        "language": "mysql"
+      }
+    ]
+  }
+}

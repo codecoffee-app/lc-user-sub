@@ -1,0 +1,36 @@
+{
+  "submissions": {
+    "select-all-employees": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797505993933,
+        "index": 8,
+        "language": "mysql"
+      }
+    ],
+    "employees-earning-above-50000": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1797506111601,
+        "index": 1,
+        "language": "mysql"
+      },
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1797506173256,
+        "index": 2,
+        "language": "mysql"
+      },
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797506216435,
+        "index": 7,
+        "language": "mysql"
+      }
+    ]
+  }
+}
