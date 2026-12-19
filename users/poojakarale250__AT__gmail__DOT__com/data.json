@@ -44,6 +44,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-minutes-to-seconds": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797602665975,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }

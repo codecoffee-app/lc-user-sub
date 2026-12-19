@@ -1,0 +1,22 @@
+{
+  "submissions": {
+    "select-all-employees": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797636265337,
+        "index": 9,
+        "language": "mysql"
+      }
+    ],
+    "employees-earning-above-50000": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797636345580,
+        "index": 8,
+        "language": "mysql"
+      }
+    ]
+  }
+}
