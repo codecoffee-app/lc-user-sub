@@ -8,6 +8,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-largest-of-three-numbers": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797738564456,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
