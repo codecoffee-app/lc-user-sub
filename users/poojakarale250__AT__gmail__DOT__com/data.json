@@ -71,6 +71,15 @@
         "index": 1,
         "language": "cpp"
       }
+    ],
+    "cpp-check-leap-year": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797837161376,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
