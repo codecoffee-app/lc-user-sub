@@ -80,6 +80,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-grade-calculator": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1797957143232,
+        "index": 1,
+        "language": "cpp"
+      }
     ]
   }
 }
