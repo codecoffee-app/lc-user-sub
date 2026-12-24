@@ -26,6 +26,38 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-day-of-week": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798000637723,
+        "index": 0,
+        "language": "cpp"
+      }
+    ],
+    "cpp-electricity-bill-calculator": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1798081659286,
+        "index": 0,
+        "language": "cpp"
+      },
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1798082290943,
+        "index": 1,
+        "language": "cpp"
+      },
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798082383019,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
