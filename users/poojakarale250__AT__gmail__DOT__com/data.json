@@ -89,6 +89,15 @@
         "index": 1,
         "language": "cpp"
       }
+    ],
+    "cpp-character-classification": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798219771688,
+        "index": 2,
+        "language": "cpp"
+      }
     ]
   }
 }

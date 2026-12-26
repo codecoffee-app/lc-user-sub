@@ -58,6 +58,22 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-character-classification": [
+      {
+        "url": "1.json",
+        "status": "Wrong Answer",
+        "timestamp": 1798173748438,
+        "index": 0,
+        "language": "cpp"
+      },
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798174514968,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
