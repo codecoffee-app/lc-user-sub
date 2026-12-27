@@ -74,6 +74,24 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-even-or-odd": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798260998576,
+        "index": 0,
+        "language": "cpp"
+      }
+    ],
+    "cpp-absolute-value": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798341554667,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
