@@ -1,0 +1,13 @@
+{
+  "submissions": {
+    "average-order-amount-per-employee": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798432951444,
+        "index": 1,
+        "language": "mysql"
+      }
+    ]
+  }
+}

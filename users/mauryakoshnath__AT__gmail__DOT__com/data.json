@@ -92,6 +92,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-basic-calculator": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798440511653,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
