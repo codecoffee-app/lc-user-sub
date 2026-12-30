@@ -101,6 +101,15 @@
         "index": 0,
         "language": "cpp"
       }
+    ],
+    "cpp-profit-or-loss": [
+      {
+        "url": "1.json",
+        "status": "Accepted",
+        "timestamp": 1798538201599,
+        "index": 0,
+        "language": "cpp"
+      }
     ]
   }
 }
